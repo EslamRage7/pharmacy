@@ -1,0 +1,100 @@
+﻿.branches-section .swiper,
+.videos-section .swiper,
+.testimonials-section .swiper {
+  padding: 15px 3px 45px;
+}
+.branch-card { padding: 24px; height: 100%; }
+.branch-card h3 { margin-top: 0; }
+.branch-card p { display: flex; align-items: center; gap: 10px; color: var(--muted); overflow-wrap: anywhere; }
+
+.video-slide { width: min(300px, 88vw); }
+.video-card { padding: 16px; background: #fff; border-radius: 20px; box-shadow: var(--shadow); }
+.video-thumb {
+  border-radius: 16px;
+  min-height: 290px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    linear-gradient(160deg, rgba(23, 105, 224, 0.83), rgba(43, 140, 255, 0.78)),
+    url("https://images.unsplash.com/photo-1599058918144-1ffabb6ab9a0?auto=format&fit=crop&w=600&q=80") center/cover;
+  color: #fff;
+  font-size: 3.4rem;
+  position: relative;
+}
+.video-thumb span {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 5px 8px;
+  border-radius: 8px;
+  font-size: 0.82rem;
+}
+.video-card h3 { margin: 12px 0 6px; }
+.videos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.videos-grid .video-card {
+  padding: 14px;
+  background: linear-gradient(165deg, rgba(255, 255, 255, 0.96), rgba(241, 248, 255, 0.94));
+  border: 1px solid rgba(23, 105, 224, 0.14);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.videos-grid .video-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 36px rgba(13, 61, 140, 0.16);
+}
+.videos-grid .video-thumb {
+  min-height: 320px;
+}
+.videos-grid .video-card h3 {
+  margin: 12px 4px 6px;
+  font: 700 1rem "Outfit";
+}
+.videos-more-link {
+  margin: 26px auto 0;
+  width: fit-content;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: linear-gradient(120deg, #2e6cff, #0ea5ff);
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 12px 28px rgba(18, 89, 194, 0.24);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.videos-more-link:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 32px rgba(18, 89, 194, 0.3);
+}
+.videos-section .container {
+  text-align: center;
+}
+
+.testimonial-card { padding: 25px; }
+.testimonial-head { display: flex; align-items: center; gap: 14px; }
+.testimonial-head img { width: 56px; height: 56px; border-radius: 50%; background: #ecf4f7; }
+.testimonial-head h3 { margin: 0; }
+.testimonial-head p { margin: 3px 0 0; color: var(--muted); font-size: 0.9rem; }
+.review { color: var(--muted); line-height: 1.8; margin: 15px 0; overflow-wrap: anywhere; }
+.stars { color: #f6b103; display: flex; gap: 6px; }
+
+@media (max-width: 992px) {
+  .videos-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .videos-grid {
+    grid-template-columns: 1fr;
+  }
+  .videos-grid .video-thumb {
+    min-height: 280px;
+  }
+}

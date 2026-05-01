@@ -1,0 +1,31 @@
+﻿.services-grid,
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.service-card,
+.feature-item,
+.branch-card,
+.testimonial-card,
+.contact-form {
+  background: var(--surface);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: 0 12px 30px rgba(9, 36, 54, 0.07);
+}
+.service-card { padding: 24px; transition: 0.3s; }
+.service-card:hover { transform: translateY(-8px); border-color: rgba(23, 105, 224, 0.34); }
+.icon-wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: grid;
+  place-content: center;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: #fff;
+  font-size: 1.2rem;
+}
+.service-card h3 { margin: 16px 0 8px; font: 700 1.16rem "Outfit"; }
+.service-card p { margin: 0; color: var(--muted); }

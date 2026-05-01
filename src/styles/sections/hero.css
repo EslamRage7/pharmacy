@@ -1,0 +1,89 @@
+﻿.hero-section {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+  padding: 140px 0 80px;
+  display: grid;
+  align-items: center;
+}
+.hero-bg-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.02);
+  transition: opacity 0.9s ease, transform 1.4s ease;
+}
+.hero-bg-video.is-front { opacity: 1; transform: scale(1); }
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(4, 24, 36, 0.72) 0%, rgba(4, 24, 36, 0.5) 40%, rgba(4, 24, 36, 0.35) 100%),
+    radial-gradient(circle at 72% 18%, rgba(99, 198, 255, 0.24), transparent 30%);
+}
+.hero-grid { position: relative; z-index: 1; display: grid; place-items: center; }
+.hero-content { text-align: center; width: min(920px, 100%); }
+.hero-chip {
+  display: inline-block;
+  padding: 8px 15px;
+  border-radius: 99px;
+  background: rgba(99, 198, 255, 0.24);
+  color: #e8f9ff;
+  font-weight: 700;
+}
+.hero-content h1 { margin: 18px 0; font: 800 clamp(2rem, 5vw, 3.9rem) "Outfit"; line-height: 1.08; }
+.hero-gradient-title {
+  background: linear-gradient(95deg, #f2f8ff 0%, #8cc4ff 48%, #69deff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero-gradient-sub {
+  margin-inline: auto;
+  max-width: 70ch;
+  background: linear-gradient(95deg, #ffffff 0%, #cde3ff 48%, #d8f2ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 500;
+}
+.hero-content p { color: rgba(235, 245, 250, 0.92); max-width: 58ch; }
+.hero-copy { animation: heroTextIn 0.7s ease; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.hero-actions a {
+  padding: 13px 24px;
+  border-radius: 12px;
+  font-weight: 700;
+  background: linear-gradient(115deg, var(--primary), var(--secondary));
+  color: #fff;
+  transition: 0.3s ease;
+}
+.hero-actions .ghost { background: transparent; color: #fff; border: 1px solid rgba(255, 255, 255, 0.45); }
+.hero-actions a:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.hero-stats { margin-top: 32px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.hero-stats div {
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.17);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 14px;
+  backdrop-filter: blur(10px);
+}
+.hero-stats h3 { margin: 0; font: 800 1.4rem "Outfit"; color: #fff; }
+.hero-stats p { margin: 4px 0 0; font-size: 0.85rem; color: rgba(230, 241, 246, 0.9); }
+.hero-video-dots { display: flex; gap: 8px; margin-top: 18px; justify-content: center; }
+.hero-video-dots span {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.38);
+  transition: 0.25s;
+}
+.hero-video-dots span.active { width: 26px; border-radius: 999px; background: #fff; }
+
+@keyframes heroTextIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
